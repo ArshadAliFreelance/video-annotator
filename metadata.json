@@ -1,0 +1,5 @@
+{
+  "name": "Video Annotator",
+  "description": "An app to automatically generate and edit annotations for video files using the Gemini API.",
+  "requestFramePermissions": []
+}
